@@ -13,3 +13,7 @@ updates:
       - dependency-name: "@vitejs/plugin-vue"
         versions:
           - ">=6"
+
+      - dependency-name: "sanitize-html"
+        versions:
+          - ">=2.19.0"
